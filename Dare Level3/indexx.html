@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortyverso - Blog de Rick and Morty</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+    
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">🌀 Mortyverso</h1>
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Busca aquí Pickle Rick... 👽">
+                    <button id="searchBtn">🔍</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-carousel">
+                <div class="hero-slide active">
+                    <img src="https://wallpapers.com/images/hd/rick-and-morty-laptop-1920-x-1080-eqbs3gdzj3lgi02q.jpg" alt="Rick Portal">
+                    <div class="hero-text">
+                        <h2>¡Bienvenido al Mortyverso!</h2>
+                        <p>Explora personajes, locaciones y episodios de la serie más loca del universo</p>
+                    </div>
+                </div>
+                <div class="hero-slide">
+                    <img src="https://i.pinimg.com/originals/81/af/72/81af721b9c2dcc8e43550bf18f582381.jpg" alt="Morty Adventure">
+                    <div class="hero-text">
+                        <h2>¡Wubba Lubba Dub Dub!</h2>
+                        <p>Encuentra tu personaje favorito del Mortyverso</p>
+                    </div>
+                </div>
+                <div class="hero-slide">
+                    <img src="https://wallpapercave.com/wp/wp1822739.jpg" alt="Rick Lab">
+                    <div class="hero-text">
+                        <h2>¡Ciencia Loca!</h2>
+                        <p>Descubre las locaciones más épicas de Rick and Morty</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn prev">❮</button>
+            <button class="carousel-btn next">❯</button>
+        </section>
+
+        <!-- Main Content -->
+        <main class="main">
+            <div class="categories">
+                <button class="category-btn active" data-category="character">👽 Personajes</button>
+                <button class="category-btn" data-category="location">📍 Locaciones</button>
+                <button class="category-btn" data-category="episode">📺 Episodios</button>
+            </div>
+
+            <div class="loading" id="loading">Cargando portal dimensional...</div>
+            <div class="cards-container" id="cardsContainer"></div>
+
+            <!-- Modal para detalles -->
+            <div class="modal" id="detailModal">
+                <div class="modal-content">
+                    <button class="modal-close">&times;</button>
+                    <div class="modal-body" id="modalBody"></div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <h3>🌀 Mortyverso</h3>
+                <p>&copy; 2026 Multiverso de Rick and Morty. Todos los portales reservados.</p>
+                <div class="social-links">
+                    <a href="#">🐍 Twitter</a>
+                    <a href="#">🎮 Discord</a>
+                    <a href="#">📺 YouTube</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
